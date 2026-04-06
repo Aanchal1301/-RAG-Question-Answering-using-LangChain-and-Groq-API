@@ -1,0 +1,15 @@
+# Core LangChain
+langchain==0.1.14
+langchain-community==0.0.31
+langchain-core==0.1.40
+langchain-ollama==0.0.3  # For Ollama integration
+
+# Vector store
+faiss-cpu==1.8.0
+
+# Document processing
+pypdf==4.0.1  # If you want PDF support
+python-dotenv==1.0.0
+
+# Utilities
+requests==2.31.0
